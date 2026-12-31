@@ -1,0 +1,5 @@
+ref/
+/dist/winhttp.dll
+/*-test.exe
+*.log
+.sow_tsr_backup_*/
